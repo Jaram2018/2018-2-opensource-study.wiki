@@ -14,3 +14,4 @@ Welcome to the 2018-2-opensource-study wiki!
 ### 회의록
 
 [2018년 9월 6일](https://github.com/Jaram2018/2018-2-opensource-study/wiki/20180906)
+[2018년 9월 13일](https://github.com/Jaram2018/2018-2-opensource-study/wiki/20180913)
