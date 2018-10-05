@@ -5,7 +5,7 @@ Welcome to the 2018-2-opensource-study wiki!
 | [pjessesco](https://github.com/pjessesco)| [appleseed](https://github.com/appleseedhq/appleseed)  |
 | [CXZ7720](https://github.com/CXZ7720) | [VSCode](https://github.com/Microsoft/vscode) |
 | [ByeongGil Jung](https://github.com/ByeongGil-Jung) | [SUSI AI](https://github.com/fossasia/susi_server) |
-
+| [NamHyunSil](https://github.com/NamHyunSil) (임시멤버) | project | 
 
 
 
