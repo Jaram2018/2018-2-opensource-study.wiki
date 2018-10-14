@@ -20,3 +20,5 @@ Welcome to the 2018-2-opensource-study wiki!
 [2018년 9월 27일](https://github.com/Jaram2018/2018-2-opensource-study/wiki/20180927)
 
 [2018년 10월 4일](https://github.com/Jaram2018/2018-2-opensource-study/wiki/20181004)
+
+[2018년 10월 11일](https://github.com/Jaram2018/2018-2-opensource-study/wiki/20181011)
